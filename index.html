@@ -1,0 +1,159 @@
+<doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport"content= "width=device,
+	intial-scale=1">
+
+<title>Grid Layout</title>
+
+<style>
+
+body {
+	background-color: #EBDED1;
+	font-style: arial;
+	margin: 20px;
+}
+
+
+h1 {
+	background-color: #DDB7B6;  
+	text-align: center;
+	color: #FAFAFA;
+}
+	.content {
+		font-family: arial;
+		font-size: 18px;
+		text-align: justify;
+	}
+	.title2 {
+		text-align: center;
+
+	}
+	.image {
+		width:200px;
+		height: 200px;
+		display: block;
+		margin: 0 auto;
+
+	}
+	.card {
+		background-color: white; 
+		padding: 20px;
+		border-radius: 10px;
+		border: 1px solid #dldce8;
+		box-shadow: 0 2px 5px #00000020;
+		display:flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		padding: 15px;
+	}
+
+	
+	.card-container {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 20px;
+		margin-bottom: 40px;
+
+	}
+@media (max-width: 600px) {
+	.card-container {
+		grid-template-columns: 1fr;
+	}
+}
+
+</style>
+
+</head>
+
+<body>
+<h1> Bath and Body Works</h1>
+
+<p class="content"> Bath and Body Works for everyone </p>
+
+<h2 class="title2"> Lists of items to purchase </h2>
+
+<h2 class="title2"> Fragrance Mist </h2>
+
+<div class="card-container">
+
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/on/demandware.static/-/Sites-bbw-storefront-catalog-my/default/dwbaaa6e00/261019-261101/028016836.jpg" alt="perfume" class="image">
+<h3>Bath & Body Works Vanilla Bean Noel Fragrance Mist</h3>
+<p> RM33 </p>
+</div>
+
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/dw/image/v2/BLFZ_PRD/on/demandware.static/-/Sites-bbw-master-catalog/default/dw159267e8/hires/28018180.jpg?sw=700&sh=1200&sm=fit" alt="perfume" class="image">
+<h3>Bath & Body Works Twisted Peppermint Fragrance Mist</h3>
+<p> RM33 </p>
+</div>
+
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/dw/image/v2/BLFZ_PRD/on/demandware.static/-/Sites-bbw-master-catalog/default/dwc7c042ff/hires/28028913.jpg?sw=500&sh=700&sm=fit" alt="perfume" class="image">
+<h3>Bath & Body Works Butterfly Fragrance Mist</h3>
+<p> RM33 </p>
+</div>
+</div>
+
+<h2 class="title2"> Body Wash </h2>
+
+<div class="card-container">
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/dw/image/v2/BLFZ_PRD/on/demandware.static/-/Sites-bbw-master-catalog/default/dw1b3f7954/hires/28021219.jpg?sw=700&sh=1200&sm=fit" alt="body wash" class="image">
+<h3>Bath & Body Works Moonlit Goddess Body Wash</h3>
+<p> RM33 </p>
+</div>
+
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/dw/image/v2/BLFZ_PRD/on/demandware.static/-/Sites-bbw-master-catalog/default/dw4f3ea3af/hires/28021031.jpg?sw=500&sh=700&sm=fit" alt="body wash" class="image">
+<h3>Bath & Body Works Infinite Radiance Morning Body Wash</h3>
+<p> RM33 </p>
+</div>
+
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/dw/image/v2/BLFZ_PRD/on/demandware.static/-/Sites-bbw-master-catalog/default/dwa3b5f7b9/hires/28029460.jpg?sw=500&sh=700&sm=fit" alt="body wash" class="image">
+<h3>Bath & Body Works Jack Skellington Body Wash</h3>
+<p> RM94 </p>
+</div>
+
+</div>
+
+<h2 class="title2"> Candles </h2>
+
+<div class="card-container">
+
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/dw/image/v2/BLFZ_PRD/on/demandware.static/-/Sites-bbw-master-catalog/default/dw37e931de/hires/28030767.jpg?sw=500&sh=700&sm=fit" alt="candle" class="image">
+<h3>Bath & Body Works Sally 3-Wick Candle</h3>
+<p> RM169 </p>
+</div>
+
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/dw/image/v2/BLFZ_PRD/on/demandware.static/-/Sites-bbw-master-catalog/default/dw73e0b78d/hires/28020959.jpg?sw=700&sh=1200&sm=fit" alt="candle" class="image">
+<h3>Bath & Body Works Snowflakes & Cashmere Candle</h3>
+<p> RM65 </p>
+</div>
+
+<div class="card">
+<img src="https://www.bathandbodyworks.com.my/dw/image/v2/BLFZ_PRD/on/demandware.static/-/Sites-bbw-master-catalog/default/dw1b1a8ea5/hires/28023627.jpg?sw=700&sh=1200&sm=fit" alt="candle" class="image">
+<h3>Bath & Body Works Frosted Cranberry Candle</h3>
+<p> RM95 </p>
+</div>
+</div>
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+	
